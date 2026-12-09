@@ -1,7 +1,7 @@
 PKG_CODE="SSTflex"
 VERSION="2.6.4"
 URL="https://github.com/westes/flex/releases/download/v2.6.4/flex-2.6.4.tar.gz"
-SHA256=""
+SHA256="e87aae032bf07c26f85ac0ed3250998c37621d95f8bd748b31f15b33c45ee995"
 
 build_flex() {
     banner "Building: flex ${VERSION}"
